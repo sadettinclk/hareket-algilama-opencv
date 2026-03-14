@@ -11,12 +11,12 @@ Projenin arka planında, görüntü verilerinin (matrislerin) manipülasyonu ve 
 * **Gürültü Optimizasyonu:** Kameradaki anlamsız ışık titremelerini hareket sanmaması için `cv2.GaussianBlur` ile görüntüler yumuşatıldı.
 * **Tip 1 Hata (False Positive) Minimizasyonu:** `cv2.contourArea` üzerinde eşik değerleri (threshold) belirlenerek, belirli bir varyansın/büyüklüğün altındaki anlamsız piksel değişimleri filtrelendi. Böylece sistemin yanlış alarm vermesi engellendi.
 
-## 🛠️ Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 * **Python 3.x**
 * **OpenCV (`cv2`):** Görüntü işleme ve matris hesaplamaları.
 * **Datetime:** Olay anının loglanması ve ekrana zaman damgası (timestamp) basılması.
 
-## 💻 Nasıl Çalıştırılır?
+## Nasıl Çalıştırılır?
 1. Repoyu bilgisayarınıza klonlayın.
 2. Gerekli kütüphaneleri kurun:
    ```bash
